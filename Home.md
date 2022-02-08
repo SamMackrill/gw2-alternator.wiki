@@ -2,9 +2,9 @@ Welcome to the gw2-alternator wiki!
 
 About
 
-* [Setup]
-* [Login]
-* [Collection]
-* [Update]
-* [API Keys]
-* [VPNs]
+* [Setup](Setup)
+* [Login](Login)
+* [Collection](Collection)
+* [Update](Update)
+* [API Keys](APIKeys)
+* [VPNs](VPNs)
