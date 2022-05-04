@@ -8,3 +8,4 @@ About
 * [Update](Update)
 * [API Keys](APIKeys)
 * [VPNs](VPNs)
+* [Functional Details](FunctionalDetails)
